@@ -1,0 +1,50 @@
+### IntelliJ IDEA ###
+out/
+.idea/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Project-specific ###
+*.class
+*.interp
+*.tokens
+src/*.jar
+compile_errors.txt
+output.txt
+compiler_output.txt
+final_output.txt
+final_verification.txt
+full_output.txt
+test_run_output.txt
+verification_output.txt
+css_final_verification.txt
+css_final_verification_2.txt
+css_verification.txt
+output_debug.txt
+final_verification_cmd.txt
